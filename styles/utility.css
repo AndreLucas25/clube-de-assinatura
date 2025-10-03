@@ -1,0 +1,97 @@
+.button {
+  margin-block: auto;
+  padding-block: 1rem;
+  font: var(--button);
+  padding-inline: 1.25rem;
+  border-radius: .5rem;
+  color: var(--text-title);
+}
+
+.desktop-only {
+  display: initial;
+}
+
+.mobile-only {
+  display: none;
+}
+
+@media (width < 80rem) {
+  .desktop-only {
+    display: none;
+  }
+
+  .mobile-only {
+    display: initial;
+  }
+}
+
+.title-lg {
+  font-size: 3rem;
+  font-family: "Raleway", sans-serif;
+  color: var(--text-title);
+  line-height: auto;
+  font-weight: 700;
+}
+
+.body-lg {
+  font: var(--body-lg);
+  color: var(--text-body);
+  font-weight: 400;
+}
+
+.subtitle {
+  font: var(--subtitle);
+  color: var(--text-body);
+}
+
+.apper {
+  opacity: 0;
+  animation: apper 5s forwards;
+  animation-delay: 500ms;
+}
+
+.apper-delay {
+  opacity: 0;
+  animation: apper-delay 1s forwards;
+  animation-delay: 1s;
+}
+
+@keyframes apper {
+  0% {
+    opacity: 0;
+  }
+
+  40% {
+    opacity: 0.8;
+  }
+
+  100% {
+    opacity: 1;
+  }
+}
+
+@keyframes apper-delay {
+  0% {
+    opacity: 0;
+  }
+
+  100% {
+    opacity: 1;
+  }
+}
+
+@media (width < 80rem) {
+  .title-lg {
+    font-size: 1.75rem;
+    font-family: "Raleway", sans-serif;
+    color: var(--text-title);
+    line-height: auto;
+    font-weight: 700;
+  }
+
+  .body-lg {
+    font: var(--body-lg);
+    font-size: .875rem;
+    color: var(--text-body);
+  }
+}
